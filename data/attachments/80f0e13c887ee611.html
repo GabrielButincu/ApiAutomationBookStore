@@ -1,0 +1,34 @@
+<div>PUT to https://fakerestapi.azurewebsites.net/api/v1/Books/1</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;id&quot;: 1,
+    &quot;title&quot;: &quot;The Stars&#39; Tennis Balls&quot;,
+    &quot;description&quot;: &quot;Vel et delectus nam accusantium harum asperiores. Molestiae ipsa sunt est et quod. Quia est sit perferendis quis. Provident fugiat eos vel. Qui hic ipsam aut fugit quam ab laborum.&quot;,
+    &quot;pageCount&quot;: 938,
+    &quot;excerpt&quot;: &quot;Esse fugiat sit est placeat.&quot;,
+    &quot;publishDate&quot;: &quot;2020-05-09T08:00:00.577217303&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X PUT &#39;https://fakerestapi.azurewebsites.net/api/v1/Books/1&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;id&quot;: 1,
+    &quot;title&quot;: &quot;The Stars&#39; Tennis Balls&quot;,
+    &quot;description&quot;: &quot;Vel et delectus nam accusantium harum asperiores. Molestiae ipsa sunt est et quod. Quia est sit perferendis quis. Provident fugiat eos vel. Qui hic ipsam aut fugit quam ab laborum.&quot;,
+    &quot;pageCount&quot;: 938,
+    &quot;excerpt&quot;: &quot;Esse fugiat sit est placeat.&quot;,
+    &quot;publishDate&quot;: &quot;2020-05-09T08:00:00.577217303&quot;
+}&#39;
+</div>
