@@ -1,0 +1,34 @@
+<div>PUT to https://fakerestapi.azurewebsites.net/api/v1/Books/1</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;id&quot;: 1,
+    &quot;title&quot;: &quot;The Man Within&quot;,
+    &quot;description&quot;: &quot;Aspernatur temporibus est. Nihil dicta quisquam nostrum cum praesentium voluptate. Consequatur vero recusandae eos consequatur cumque dolorem. Minima autem itaque dolor quod eaque ab nemo.&quot;,
+    &quot;pageCount&quot;: 556,
+    &quot;excerpt&quot;: &quot;Nesciunt nemo dolor similique vero.&quot;,
+    &quot;publishDate&quot;: &quot;2024-05-15T07:42:37.446775267&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X PUT &#39;https://fakerestapi.azurewebsites.net/api/v1/Books/1&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;id&quot;: 1,
+    &quot;title&quot;: &quot;The Man Within&quot;,
+    &quot;description&quot;: &quot;Aspernatur temporibus est. Nihil dicta quisquam nostrum cum praesentium voluptate. Consequatur vero recusandae eos consequatur cumque dolorem. Minima autem itaque dolor quod eaque ab nemo.&quot;,
+    &quot;pageCount&quot;: 556,
+    &quot;excerpt&quot;: &quot;Nesciunt nemo dolor similique vero.&quot;,
+    &quot;publishDate&quot;: &quot;2024-05-15T07:42:37.446775267&quot;
+}&#39;
+</div>
